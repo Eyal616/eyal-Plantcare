@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PlantCare User Guide"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/holo_green_dark"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Dashboard:\nMonitor total plants, watering needs, and access quick tools.\n\n2. My Plants:\nManage your plant collection, view watering dates, and record watering history.\n\n3. AI Plant Doctor:\nTake or upload photos of plants to diagnose health problems, yellow leaves, and diseases.\n\n4. Weather:\nCheck local weather conditions to optimize plant care and watering schedules.\n\n5. Reminders &amp; Timer:\nSet notification alarms and use the countdown timer for plant care activities.\n\n6. Text To Speech:\nListen to plant care instructions aloud."
+            android:textSize="14sp"
+            android:textColor="@android:color/black"
+            android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+</ScrollView>

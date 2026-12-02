@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:title="Dashboard" />
+    <item
+        android:id="@+id/nav_my_plants"
+        android:title="My Plants" />
+    <item
+        android:id="@+id/nav_ai_doctor"
+        android:title="AI Plant Doctor" />
+    <item
+        android:id="@+id/nav_weather"
+        android:title="Weather" />
+    <item
+        android:id="@+id/nav_reminders"
+        android:title="Reminder Settings" />
+    <item
+        android:id="@+id/nav_tts"
+        android:title="Text To Speech" />
+    <item
+        android:id="@+id/nav_timer"
+        android:title="Count Down Timer" />
+    <item
+        android:id="@+id/nav_guide"
+        android:title="User Guide" />
+    <item
+        android:id="@+id/nav_about"
+        android:title="About Developer" />
+</menu>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Dashboard" />
+    <item
+        android:id="@+id/nav_my_plants"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="My Plants" />
+    <item
+        android:id="@+id/nav_ai_doctor"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="AI Doctor" />
+    <item
+        android:id="@+id/nav_weather"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Weather" />
+</menu>

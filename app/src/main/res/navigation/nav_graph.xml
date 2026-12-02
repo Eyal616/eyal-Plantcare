@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.example.finalproject.ui.fragments.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/nav_my_plants"
+        android:name="com.example.finalproject.ui.fragments.MyPlantsFragment"
+        android:label="My Plants" />
+
+    <fragment
+        android:id="@+id/nav_add_plant"
+        android:name="com.example.finalproject.ui.fragments.AddPlantFragment"
+        android:label="Add Plant" />
+
+    <fragment
+        android:id="@+id/nav_plant_details"
+        android:name="com.example.finalproject.ui.fragments.PlantDetailsFragment"
+        android:label="Plant Details" />
+
+    <fragment
+        android:id="@+id/nav_history"
+        android:name="com.example.finalproject.ui.fragments.WateringHistoryFragment"
+        android:label="Watering History" />
+
+    <fragment
+        android:id="@+id/nav_ai_doctor"
+        android:name="com.example.finalproject.ui.fragments.AiDoctorFragment"
+        android:label="AI Plant Doctor" />
+
+    <fragment
+        android:id="@+id/nav_ai_result"
+        android:name="com.example.finalproject.ui.fragments.AiResultFragment"
+        android:label="Diagnosis Results" />
+
+    <fragment
+        android:id="@+id/nav_weather"
+        android:name="com.example.finalproject.ui.fragments.WeatherFragment"
+        android:label="Weather" />
+
+    <fragment
+        android:id="@+id/nav_reminders"
+        android:name="com.example.finalproject.ui.fragments.ReminderSettingsFragment"
+        android:label="Reminder Settings" />
+
+    <fragment
+        android:id="@+id/nav_tts"
+        android:name="com.example.finalproject.ui.fragments.TtsFragment"
+        android:label="Text To Speech" />
+
+    <fragment
+        android:id="@+id/nav_timer"
+        android:name="com.example.finalproject.ui.fragments.TimerFragment"
+        android:label="Count Down Timer" />
+
+    <fragment
+        android:id="@+id/nav_guide"
+        android:name="com.example.finalproject.ui.fragments.UserGuideFragment"
+        android:label="User Guide" />
+
+    <fragment
+        android:id="@+id/nav_about"
+        android:name="com.example.finalproject.ui.fragments.AboutFragment"
+        android:label="About Developer" />
+
+</navigation>
